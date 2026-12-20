@@ -1,85 +1,93 @@
 ---
-title: YourHoster.at
+title: Richte dein Hosting Schritt für Schritt ein.
+description: Anleitungen für Kundenbereich, Hosting-Produkte, Domains und Abrechnung – verständlich erklärt und direkt zum passenden Thema.
 seo:
   title: YourHoster.at – Dokumentation
-  description: Hilfe, Anleitungen und Antworten rund um dein Hosting bei YourHoster.at.
+  description: Anleitungen und Hilfe rund um dein Hosting bei YourHoster.at.
 navigation:
   title: Startseite
+links:
+  - label: Jetzt loslegen
+    to: /getting-started
+    icon: i-lucide-arrow-right
+  - label: Alle Anleitungen ansehen
+    to: /products
+    variant: outline
+    icon: i-lucide-book-open
 ---
-
-# Dein Hosting. Einfach eingerichtet.
-
-Alles, was du für deinen Start mit YourHoster.at brauchst – von der Bestellung bis zum laufenden Projekt.
-
-Hier findest du verständliche Anleitungen zu deinem Kundenkonto, deinen Hosting-Produkten, Domains und Abrechnung. Schritt für Schritt und ohne Fachchinesisch.
-
-[Erste Schritte](/getting-started) [Hilfe & Fehlerbehebung](/help/troubleshooting)
 
 ## In wenigen Schritten startklar
 
-Der genaue Ablauf hängt von deinem gebuchten Produkt ab. Diese Orientierung bringt dich vom Kauf zur ersten Einrichtung.
+Vom ersten Login bis zur fertigen Einrichtung – folge diesen Schritten und spring direkt zur passenden Anleitung.
 
-### 01 · Kundenkonto öffnen
+::card-group
 
-Melde dich im Kundenbereich an. Dort findest du deine Bestellungen, Vertragsdetails und – je nach Produkt – die Verwaltungsoberfläche.
+::card{title="Kundenbereich öffnen" icon="i-lucide-layout-dashboard" to="/getting-started"}
+Melde dich mit deinem YourHoster.at-Konto an und finde dort Bestellungen, Vertragsdetails und deine Produktverwaltung.
+::
 
-[Zum Kundenbereich](#)
+::card{title="Produkt auswählen" icon="i-lucide-server" to="/products"}
+Öffne dein gebuchtes Produkt und prüfe Status, verfügbare Einstellungen und die passenden Zugangsdaten.
+::
 
-### 02 · Produkt auswählen
+::card{title="Zugang absichern" icon="i-lucide-shield-check" to="/account/security"}
+Schütze dein Konto mit einem starken Passwort und teile Zugangsdaten niemals öffentlich.
+::
 
-Öffne das gewünschte Hosting-Produkt und prüfe Status, Zugangsdaten und verfügbare Einstellungen.
+::card{title="Einrichtung testen" icon="i-lucide-circle-check" to="/help/troubleshooting"}
+Prüfe, ob Website oder Dienst erreichbar ist. Bei Problemen hilft dir unsere Fehlerbehebung.
+::
 
-[Produkte verstehen](/products)
+::
 
-### 03 · Zugangsdaten sicher nutzen
+## Finde die passende Anleitung
 
-Verwende die Zugangsdaten aus deinem Kundenbereich. Teile Passwörter niemals und ändere temporäre Kennwörter direkt.
+Wähle den Bereich, der zu deinem Vorhaben passt. Verfügbare Funktionen richten sich nach deinem Produkt und Tarif.
 
-[Sicherheit & Zugang](/account/security)
+::card-group
 
-### 04 · Einrichtung testen
+::card{title="Webhosting" icon="i-lucide-panels-top-left" to="/products/webhosting"}
+Website-Dateien, Datenbanken, HTTPS und die Verbindung deiner Domain.
+::
 
-Folge der passenden Anleitung und prüfe anschließend, ob dein Dienst wie erwartet erreichbar ist.
+::card{title="Server" icon="i-lucide-server-cog" to="/products/server"}
+Verbindung, Verwaltung und wichtige Grundlagen für einen sicheren Betrieb.
+::
 
-[Erste Schritte](/getting-started)
+::card{title="Domains & DNS" icon="i-lucide-globe-2" to="/domains"}
+Domain verbinden, DNS verstehen und Änderungen sauber prüfen.
+::
 
-## Was möchtest du einrichten?
+::card{title="Konto & Abrechnung" icon="i-lucide-receipt-text" to="/account"}
+Kontosicherheit, Rechnungen und Vertragsdetails an einem Ort.
+::
 
-Wähle den Bereich, der zu deinem Vorhaben passt. Verfügbarkeit und konkrete Funktionen richten sich nach deinem gebuchten Tarif.
+::
 
-### Webhosting
+## Häufige Fragen
 
-Die Grundlagen für deine Website: Dateien, Datenbanken, SSL und die Verbindung mit einer Domain.
+::card-group
 
-[Webhosting entdecken](/products/webhosting)
+::card{title="Wo finde ich meine Zugangsdaten?" icon="i-lucide-key-round" to="/account/security#zugangsdaten"}
+In der jeweiligen Produktverwaltung oder den Einrichtungsinformationen.
+::
 
-### Server
+::card{title="Meine Website ist nicht erreichbar" icon="i-lucide-globe" to="/help/troubleshooting#website-nicht-erreichbar"}
+Prüfe Produktstatus, Domain-Zuordnung, DNS und Website-Dateien.
+::
 
-Grundlagen zur Verwaltung, zum Starten und zum sicheren Betrieb eines Servers.
+::card{title="Wie verbinde ich eine Domain?" icon="i-lucide-link" to="/domains"}
+Hier findest du die Schritte und worauf du bei E-Mail-DNS achten solltest.
+::
 
-[Server verwalten](/products/server)
+::card{title="Wo finde ich meine Rechnung?" icon="i-lucide-file-text" to="/account/billing#rechnungen"}
+Öffne den Abrechnungsbereich in deinem Kundenkonto.
+::
 
-### Domains & DNS
+::
 
-Eine Domain verbinden und DNS-Einträge nachvollziehbar einrichten.
+## Noch Fragen? Wir helfen dir weiter.
 
-[Domains & DNS](/domains)
-
-### Konto & Abrechnung
-
-Kontodaten, Rechnungen, Laufzeiten und wiederkehrende Zahlungen im Blick behalten.
-
-[Konto & Abrechnung](/account/billing)
-
-## Häufig gebraucht
-
-- [Wo finde ich meine Zugangsdaten?](/account/security#zugangsdaten)
-- [Wie verbinde ich eine Domain?](/domains)
-- [Meine Website ist nicht erreichbar](/help/troubleshooting#website-nicht-erreichbar)
-- [Wie kann ich eine Rechnung finden?](/account/billing#rechnungen)
-
-## Wenn etwas nicht klappt
-
-Prüfe zuerst den Produktstatus und die zugehörigen Zugangsdaten im Kundenbereich. In der Fehlerbehebung findest du die häufigsten Ursachen und sinnvolle nächste Schritte.
+Finde mögliche Ursachen selbst oder bereite eine Supportanfrage mit den wichtigen Informationen vor.
 
 [Zur Fehlerbehebung](/help/troubleshooting) · [Support kontaktieren](/help/support)
