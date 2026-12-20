@@ -1,0 +1,16 @@
+{
+  "name": "docs",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build"
+  },
+  "dependencies": {
+    "@nuxt/devtools": "^4.3.0",
+    "@nuxt/kit": "^4.7.1",
+    "better-sqlite3": "^13.2.0",
+    "docus": "latest",
+    "nuxt": "^4.7.0",
+    "nuxt-studio": "^1.8.2",
+    "vite": "^8.4.4"
+  }
+}
