@@ -21,6 +21,12 @@ Ein Server bietet eine Umgebung für Anwendungen oder Dienste. Vor dem Betrieb s
 
 [Server verwalten](/products/server)
 
+## Weitere Anleitungen
+
+- [Backups planen und wiederherstellen](/products/backups)
+- [HTTPS und SSL/TLS prüfen](/products/ssl)
+- [Eine Website umziehen](/products/website-umzug)
+
 ## Nicht sicher, welches Produkt du hast?
 
 Prüfe die Bestellbestätigung oder die Produktübersicht in deinem Kundenbereich. Verwende keine Anleitung, deren Voraussetzungen dein Produkt nicht erfüllt.

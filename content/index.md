@@ -1,11 +1,11 @@
 ---
-title: Richte dein Hosting Schritt für Schritt ein.
-description: Anleitungen für Kundenbereich, Hosting-Produkte, Domains und Abrechnung – verständlich erklärt und direkt zum passenden Thema.
+title: Your Hoster Docs
+description: Richte dein Hosting Schritt für Schritt ein – mit verständlichen Anleitungen für Konto, Produkte, Domains und Website.
 seo:
-  title: YourHoster.at – Dokumentation
-  description: Anleitungen und Hilfe rund um dein Hosting bei YourHoster.at.
+  title: Your Hoster Docs
+  description: Anleitungen und Hilfe rund um Hosting, Domains, Websites, Sicherheit und Abrechnung bei YourHoster.at.
 navigation:
-  title: Startseite
+  title: Your Hoster Docs
 links:
   - label: Jetzt loslegen
     to: /getting-started
@@ -60,6 +60,18 @@ Domain verbinden, DNS verstehen und Änderungen sauber prüfen.
 
 ::card{title="Konto & Abrechnung" icon="i-lucide-receipt-text" to="/account"}
 Kontosicherheit, Rechnungen und Vertragsdetails an einem Ort.
+::
+
+::card{title="Backups & Wiederherstellung" icon="i-lucide-database-backup" to="/products/backups"}
+Schütze Dateien und Datenbanken und plane die Wiederherstellung.
+::
+
+::card{title="HTTPS & SSL" icon="i-lucide-lock-keyhole" to="/products/ssl"}
+Richte verschlüsselte Verbindungen ein und prüfe Zertifikate.
+::
+
+::card{title="Website-Umzug" icon="i-lucide-refresh-cw" to="/products/website-umzug"}
+Plane den Wechsel von Dateien, Datenbank, Domain und E-Mail.
 ::
 
 ::
