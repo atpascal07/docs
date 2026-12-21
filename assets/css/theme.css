@@ -28,6 +28,7 @@
 }
 
 :root {
+  --ui-radius: 1rem;
   --ui-color-primary-500: #2453ff;
   --ui-color-primary-600: #1d45e5;
   --ui-color-primary-700: #193ac2;
@@ -49,4 +50,14 @@ select {
   --ui-color-primary-500: #7894ff;
   --ui-color-primary-600: #5e7cff;
   --ui-primary: #7894ff;
+}
+
+/* Enforce the card shape independently of Tailwind's runtime class scanning. */
+.docs-rounded-card {
+  border-radius: 1.5rem !important;
+  overflow: hidden;
+}
+
+.docs-rounded-card > [data-slot='spotlight'] {
+  border-radius: inherit;
 }
