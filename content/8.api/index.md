@@ -3,6 +3,7 @@ title: API
 description: Eigene Skripte und Integrationen mit der Your-Hoster-Kunden-API.
 navigation:
   title: API
+  icon: i-fa6-solid-code
 ---
 
 # API

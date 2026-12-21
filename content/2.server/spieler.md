@@ -3,6 +3,7 @@ title: Spieler
 description: Spielerliste und Moderationsaktionen für Minecraft Java.
 navigation:
   title: Spieler
+  icon: i-fa6-solid-users
 ---
 
 # Spieler

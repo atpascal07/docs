@@ -3,6 +3,7 @@ title: Serverliste
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Serverliste
+  icon: i-fa6-solid-list
 ---
 
 # Serverliste

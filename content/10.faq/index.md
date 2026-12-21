@@ -3,6 +3,7 @@ title: FAQ
 description: Antworten auf häufige Fragen.
 navigation:
   title: FAQ
+  icon: i-fa6-solid-circle-question
 ---
 
 # FAQ

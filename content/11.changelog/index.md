@@ -3,6 +3,7 @@ title: Changelog
 description: Änderungen und neue Funktionen.
 navigation:
   title: Changelog
+  icon: i-fa6-solid-code-branch
 ---
 
 # Changelog

@@ -3,6 +3,7 @@ title: Guthaben
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Guthaben
+  icon: i-fa6-solid-wallet
 ---
 
 # Guthaben

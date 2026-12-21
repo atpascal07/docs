@@ -3,6 +3,7 @@ title: Power
 description: Gameserver starten, neu starten oder stoppen.
 navigation:
   title: Power
+  icon: i-fa6-solid-bolt
 ---
 
 # Power

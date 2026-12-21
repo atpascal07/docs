@@ -3,6 +3,7 @@ title: Eigene Adresse
 description: Eine leicht merkbare Serveradresse einrichten.
 navigation:
   title: Eigene Adresse
+  icon: i-fa6-solid-globe
 ---
 
 # Eigene Adresse

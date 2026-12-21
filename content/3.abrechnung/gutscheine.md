@@ -3,6 +3,7 @@ title: Gutscheine
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Gutscheine
+  icon: i-fa6-solid-ticket
 ---
 
 # Gutscheine

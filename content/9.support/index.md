@@ -3,6 +3,7 @@ title: Support
 description: Hilfe erhalten und eine Anfrage vorbereiten.
 navigation:
   title: Support
+  icon: i-fa6-solid-life-ring
 ---
 
 # Support

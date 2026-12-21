@@ -3,6 +3,7 @@ title: Benachrichtigungen
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Benachrichtigungen
+  icon: i-fa6-solid-bell
 ---
 
 # Benachrichtigungen

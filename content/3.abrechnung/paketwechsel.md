@@ -3,6 +3,7 @@ title: Paketwechsel
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Paketwechsel
+  icon: i-fa6-solid-arrows-rotate
 ---
 
 # Paketwechsel

@@ -3,6 +3,7 @@ title: Plugins & Mods
 description: Plugins und Mods über die Serververwaltung finden und installieren.
 navigation:
   title: Plugins & Mods
+  icon: i-fa6-solid-puzzle-piece
 ---
 
 # Plugins & Mods

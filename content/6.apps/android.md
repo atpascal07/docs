@@ -3,6 +3,7 @@ title: Android
 description: Android-App und Anmeldung mit deinem Your Hoster-Konto.
 navigation:
   title: Android
+  icon: i-fa6-solid-mobile-screen-button
 ---
 
 # Android

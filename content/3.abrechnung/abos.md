@@ -3,6 +3,7 @@ title: Abos
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Abos
+  icon: i-fa6-solid-rotate
 ---
 
 # Abos

@@ -3,6 +3,7 @@ title: Apps
 description: Your Hoster im Browser sowie die Android- und iPhone-App.
 navigation:
   title: Apps
+  icon: i-fa6-solid-mobile-screen-button
 ---
 
 # Apps

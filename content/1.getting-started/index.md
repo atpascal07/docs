@@ -3,6 +3,7 @@ title: Erste Schritte
 description: Konto, Bestellung und dein erster Serverstart.
 navigation:
   title: Erste Schritte
+  icon: i-fa6-solid-rocket
 ---
 
 # Erste Schritte

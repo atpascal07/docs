@@ -3,6 +3,7 @@ title: Rechnungen
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Rechnungen
+  icon: i-fa6-solid-file-invoice
 ---
 
 # Rechnungen

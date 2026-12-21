@@ -3,6 +3,7 @@ title: Registrierung
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Registrierung
+  icon: i-fa6-solid-user-plus
 ---
 
 # Registrierung

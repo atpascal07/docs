@@ -3,6 +3,7 @@ title: iPhone
 description: iPhone-App per AltStore installieren und mit dem Panel verbinden.
 navigation:
   title: iPhone
+  icon: i-fa6-solid-mobile-screen
 ---
 
 # iPhone

@@ -3,6 +3,7 @@ title: Abrechnung
 description: Abos, Rechnungen und Änderungen an deinem Paket.
 navigation:
   title: Abrechnung
+  icon: i-fa6-solid-receipt
 ---
 
 # Abrechnung

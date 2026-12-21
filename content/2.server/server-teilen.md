@@ -3,6 +3,7 @@ title: Server teilen
 description: Freunde einladen und ihre Serverrechte festlegen.
 navigation:
   title: Server teilen
+  icon: i-fa6-solid-user-group
 ---
 
 # Server teilen

@@ -3,6 +3,7 @@ title: Datenbanken
 description: MySQL-Datenbanken für Plugins und Mods verwalten.
 navigation:
   title: Datenbanken
+  icon: i-fa6-solid-database
 ---
 
 # Datenbanken

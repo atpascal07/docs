@@ -3,6 +3,7 @@ title: Backups
 description: Backups deines Gameservers erstellen und verwalten.
 navigation:
   title: Backups
+  icon: i-fa6-solid-box-archive
 ---
 
 # Backups

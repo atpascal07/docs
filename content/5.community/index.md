@@ -3,6 +3,7 @@ title: Community
 description: Öffentliche Community-Funktionen.
 navigation:
   title: Community
+  icon: i-fa6-solid-users
 ---
 
 # Community

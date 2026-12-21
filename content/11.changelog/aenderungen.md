@@ -3,6 +3,7 @@ title: Änderungen
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Änderungen
+  icon: i-fa6-solid-clock-rotate-left
 ---
 
 # Änderungen

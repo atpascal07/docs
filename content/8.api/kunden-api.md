@@ -3,6 +3,7 @@ title: Kunden-API
 description: API-Tokens erstellen und Server, Abos und Rechnungen abrufen.
 navigation:
   title: Kunden-API
+  icon: i-fa6-solid-code
 ---
 
 # Kunden-API

@@ -3,6 +3,7 @@ title: SFTP
 description: Dateizugriffsdaten für deinen Gameserver finden.
 navigation:
   title: SFTP
+  icon: i-fa6-solid-folder-open
 ---
 
 # SFTP

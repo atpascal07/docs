@@ -6,6 +6,7 @@ seo:
   description: Deutsche Kundendokumentation für Gameserver-Hosting bei Your Hoster.
 navigation:
   title: Startseite
+  icon: i-fa6-solid-house
 ---
 
 <DocsLanding />

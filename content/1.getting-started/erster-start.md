@@ -3,6 +3,7 @@ title: Erster Start
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Erster Start
+  icon: i-fa6-solid-power-off
 ---
 
 # Erster Start

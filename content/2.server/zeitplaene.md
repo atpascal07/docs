@@ -3,6 +3,7 @@ title: Zeitpläne
 description: Wiederkehrende Serveraktionen planen.
 navigation:
   title: Zeitpläne
+  icon: i-fa6-solid-clock
 ---
 
 # Zeitpläne

@@ -3,6 +3,7 @@ title: Passkeys
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Passkeys
+  icon: i-fa6-solid-key
 ---
 
 # Passkeys

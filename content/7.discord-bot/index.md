@@ -3,6 +3,7 @@ title: Discord-Bot
 description: Befehle und Einrichtung des Discord-Bots.
 navigation:
   title: Discord-Bot
+  icon: i-fa6-solid-robot
 ---
 
 # Discord-Bot

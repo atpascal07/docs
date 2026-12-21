@@ -31,5 +31,19 @@ export default defineAppConfig({
         base: 'rounded-full',
       },
     },
+    contentNavigation: {
+      variant: 'pill',
+      highlight: true,
+      highlightColor: 'primary',
+      slots: {
+        list: 'flex flex-col gap-1',
+        listWithChildren: 'ms-3 border-s border-default ps-2',
+        itemWithChildren: 'flex flex-col gap-1 mb-3',
+        trigger: 'font-bold text-highlighted',
+        link: 'group relative w-full rounded-xl px-3 py-2 before:inset-y-0.5 before:inset-x-0 before:rounded-xl flex items-center gap-2.5 text-sm transition-colors',
+        linkLeadingIcon: 'shrink-0 size-5',
+        linkTitle: 'truncate',
+      },
+    },
   },
 })

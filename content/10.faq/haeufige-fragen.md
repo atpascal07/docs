@@ -3,6 +3,7 @@ title: Häufige Fragen
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Häufige Fragen
+  icon: i-fa6-solid-circle-question
 ---
 
 # Häufige Fragen

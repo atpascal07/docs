@@ -3,6 +3,7 @@ title: Kündigung
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Kündigung
+  icon: i-fa6-solid-circle-xmark
 ---
 
 # Kündigung

@@ -3,6 +3,7 @@ title: Einstellungen
 description: Spiel, Version und weitere Gameserver-Einstellungen anpassen.
 navigation:
   title: Einstellungen
+  icon: i-fa6-solid-sliders
 ---
 
 # Einstellungen

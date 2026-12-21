@@ -3,6 +3,7 @@ title: Bestellung
 description: TODO – Panel-Ablauf verifizieren.
 navigation:
   title: Bestellung
+  icon: i-fa6-solid-cart-shopping
 ---
 
 # Bestellung

@@ -3,6 +3,7 @@ title: Konsole
 description: Live-Ausgabe und Befehle für deinen Gameserver.
 navigation:
   title: Konsole
+  icon: i-fa6-solid-terminal
 ---
 
 # Konsole

@@ -3,6 +3,7 @@ title: Server
 description: Übersicht über Status, Ressourcen und Verwaltung deines Gameservers.
 navigation:
   title: Server
+  icon: i-fa6-solid-server
 ---
 
 # Server

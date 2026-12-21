@@ -3,6 +3,7 @@ title: Konto & Sicherheit
 description: Anmeldung, Verknüpfungen und Benachrichtigungen.
 navigation:
   title: Konto & Sicherheit
+  icon: i-fa6-solid-shield-halved
 ---
 
 # Konto & Sicherheit

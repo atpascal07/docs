@@ -3,6 +3,7 @@ title: Web-App (PWA)
 description: Your Hoster im Browser nutzen und als Web-App installieren.
 navigation:
   title: Web-App (PWA)
+  icon: i-fa6-solid-mobile-screen
 ---
 
 # Web-App (PWA)
