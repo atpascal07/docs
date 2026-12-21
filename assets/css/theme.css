@@ -28,6 +28,7 @@
 }
 
 :root {
+  --ui-radius: 1rem;
   --ui-color-primary-500: #2453ff;
   --ui-color-primary-600: #1d45e5;
   --ui-color-primary-700: #193ac2;
