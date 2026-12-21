@@ -24,10 +24,10 @@
       description="Von der Registrierung zum ersten Serverstart."
     >
       <UPageGrid class="md:grid-cols-2 xl:grid-cols-4">
-        <UPageCard title="Konto erstellen" description="Lege dein Kundenkonto an und bestätige die erforderlichen Angaben." icon="i-fa6-solid-user-plus" to="/getting-started/registrierung" spotlight spotlight-color="primary" :ui="{ leadingIcon: 'text-blue-500' }" />
-        <UPageCard title="Paket wählen" description="Wähle das passende Angebot für deinen Gameserver." icon="i-fa6-solid-gamepad" to="/getting-started/bestellung" spotlight spotlight-color="secondary" :ui="{ leadingIcon: 'text-violet-500' }" />
-        <UPageCard title="Bezahlen" description="Schließe die Bestellung über eine im Panel angebotene Zahlungsart ab." icon="i-fa6-solid-credit-card" to="/abrechnung" spotlight spotlight-color="success" :ui="{ leadingIcon: 'text-emerald-500' }" />
-        <UPageCard title="Server starten" description="Öffne deinen Server im Panel und starte ihn zum ersten Mal." icon="i-fa6-solid-power-off" to="/getting-started/erster-start" spotlight spotlight-color="info" :ui="{ leadingIcon: 'text-amber-500' }" />
+        <UPageCard class="docs-rounded-card" title="Konto erstellen" description="Lege dein Kundenkonto an und bestätige die erforderlichen Angaben." icon="i-fa6-solid-user-plus" to="/getting-started/registrierung" spotlight spotlight-color="primary" :ui="{ leadingIcon: 'text-blue-500' }" />
+        <UPageCard class="docs-rounded-card" title="Paket wählen" description="Wähle das passende Angebot für deinen Gameserver." icon="i-fa6-solid-gamepad" to="/getting-started/bestellung" spotlight spotlight-color="secondary" :ui="{ leadingIcon: 'text-violet-500' }" />
+        <UPageCard class="docs-rounded-card" title="Bezahlen" description="Schließe die Bestellung über eine im Panel angebotene Zahlungsart ab." icon="i-fa6-solid-credit-card" to="/abrechnung" spotlight spotlight-color="success" :ui="{ leadingIcon: 'text-emerald-500' }" />
+        <UPageCard class="docs-rounded-card" title="Server starten" description="Öffne deinen Server im Panel und starte ihn zum ersten Mal." icon="i-fa6-solid-power-off" to="/getting-started/erster-start" spotlight spotlight-color="info" :ui="{ leadingIcon: 'text-amber-500' }" />
       </UPageGrid>
     </UPageSection>
 
@@ -36,15 +36,15 @@
       description="Direkteinstiege zu den Themen deiner Kundendoku."
     >
       <UPageGrid>
-        <UPageCard title="Server verwalten" description="Konsole, Power, Dateien, Spieler und Einstellungen." icon="i-fa6-solid-server" to="/server" spotlight spotlight-color="primary" :ui="{ leadingIcon: 'text-rose-500' }" />
-        <UPageCard title="Backups & Datenbanken" description="Sicherungen und Datenbanken – Verfügbarkeit im Panel zu prüfen." icon="i-fa6-solid-database" to="/server/backups" spotlight spotlight-color="warning" :ui="{ leadingIcon: 'text-cyan-500' }" />
-        <UPageCard title="Abrechnung" description="Abos, Rechnungen, Guthaben, Gutscheine und Paketwechsel." icon="i-fa6-solid-receipt" to="/abrechnung" spotlight spotlight-color="success" :ui="{ leadingIcon: 'text-fuchsia-500' }" />
-        <UPageCard title="Konto & Sicherheit" description="Passkeys, 2FA, Discord und Benachrichtigungen." icon="i-fa6-solid-shield-halved" to="/konto-sicherheit" spotlight spotlight-color="error" :ui="{ leadingIcon: 'text-orange-500' }" />
-        <UPageCard title="Community" description="Öffentliche Serverseite, Serverliste und Ideen." icon="i-fa6-solid-users" to="/community" spotlight spotlight-color="secondary" :ui="{ leadingIcon: 'text-indigo-500' }" />
-        <UPageCard title="Apps" description="PWA, Android und iPhone." icon="i-fa6-solid-mobile-screen-button" to="/apps" spotlight spotlight-color="info" :ui="{ leadingIcon: 'text-teal-500' }" />
-        <UPageCard title="Discord-Bot" description="Befehle und Funktionen – TODO: Befehle aus dem Panel prüfen." icon="i-fa6-solid-robot" to="/discord-bot" spotlight spotlight-color="warning" :ui="{ leadingIcon: 'text-pink-500' }" />
-        <UPageCard title="Kunden-API" description="API-Referenz und curl-Beispiele – TODO: Endpunkte verifizieren." icon="i-fa6-solid-code" to="/api" spotlight spotlight-color="primary" :ui="{ leadingIcon: 'text-lime-500' }" />
-        <UPageCard title="Support & FAQ" description="Hilfe finden und häufige Fragen klären." icon="i-fa6-solid-life-ring" to="/support" spotlight spotlight-color="success" :ui="{ leadingIcon: 'text-sky-500' }" />
+        <UPageCard class="docs-rounded-card" title="Server verwalten" description="Konsole, Power, Dateien, Spieler und Einstellungen." icon="i-fa6-solid-server" to="/server" spotlight spotlight-color="primary" :ui="{ leadingIcon: 'text-rose-500' }" />
+        <UPageCard class="docs-rounded-card" title="Backups & Datenbanken" description="Sicherungen und Datenbanken – Verfügbarkeit im Panel zu prüfen." icon="i-fa6-solid-database" to="/server/backups" spotlight spotlight-color="warning" :ui="{ leadingIcon: 'text-cyan-500' }" />
+        <UPageCard class="docs-rounded-card" title="Abrechnung" description="Abos, Rechnungen, Guthaben, Gutscheine und Paketwechsel." icon="i-fa6-solid-receipt" to="/abrechnung" spotlight spotlight-color="success" :ui="{ leadingIcon: 'text-fuchsia-500' }" />
+        <UPageCard class="docs-rounded-card" title="Konto & Sicherheit" description="Passkeys, 2FA, Discord und Benachrichtigungen." icon="i-fa6-solid-shield-halved" to="/konto-sicherheit" spotlight spotlight-color="error" :ui="{ leadingIcon: 'text-orange-500' }" />
+        <UPageCard class="docs-rounded-card" title="Community" description="Öffentliche Serverseite, Serverliste und Ideen." icon="i-fa6-solid-users" to="/community" spotlight spotlight-color="secondary" :ui="{ leadingIcon: 'text-indigo-500' }" />
+        <UPageCard class="docs-rounded-card" title="Apps" description="PWA, Android und iPhone." icon="i-fa6-solid-mobile-screen-button" to="/apps" spotlight spotlight-color="info" :ui="{ leadingIcon: 'text-teal-500' }" />
+        <UPageCard class="docs-rounded-card" title="Discord-Bot" description="Befehle und Funktionen – TODO: Befehle aus dem Panel prüfen." icon="i-fa6-solid-robot" to="/discord-bot" spotlight spotlight-color="warning" :ui="{ leadingIcon: 'text-pink-500' }" />
+        <UPageCard class="docs-rounded-card" title="Kunden-API" description="API-Referenz und curl-Beispiele – TODO: Endpunkte verifizieren." icon="i-fa6-solid-code" to="/api" spotlight spotlight-color="primary" :ui="{ leadingIcon: 'text-lime-500' }" />
+        <UPageCard class="docs-rounded-card" title="Support & FAQ" description="Hilfe finden und häufige Fragen klären." icon="i-fa6-solid-life-ring" to="/support" spotlight spotlight-color="success" :ui="{ leadingIcon: 'text-sky-500' }" />
       </UPageGrid>
     </UPageSection>
 
@@ -54,10 +54,10 @@
       orientation="horizontal"
     >
       <UPageGrid class="md:grid-cols-2">
-        <UPageCard title="Wie starte ich meinen Gameserver?" description="Öffne die Serververwaltung und folge der Start-Anleitung. Der exakte Panel-Ablauf ist noch TODO – Panel-Quellen fehlen." icon="i-fa6-solid-circle-question" to="/getting-started/erster-start" variant="outline" />
-        <UPageCard title="Wo finde ich meine Rechnung?" description="Der Rechnungsbereich ist als TODO markiert, bis seine Existenz und der Menüpfad im Panel bestätigt sind." icon="i-fa6-solid-file-lines" to="/abrechnung/rechnungen" variant="outline" />
-        <UPageCard title="Welche Befehle hat der Discord-Bot?" description="Die vollständige Befehlsliste muss aus den Panel-Quellen ermittelt werden." icon="i-fa6-solid-circle-question" to="/discord-bot/befehle" variant="outline" />
-        <UPageCard title="Wie erreiche ich den Support?" description="Der offizielle Kontaktweg muss anhand der Kundenseite bestätigt werden." icon="i-fa6-solid-life-ring" to="/support/kontakt" variant="outline" />
+        <UPageCard class="docs-rounded-card" title="Wie starte ich meinen Gameserver?" description="Öffne die Serververwaltung und folge der Start-Anleitung. Der exakte Panel-Ablauf ist noch TODO – Panel-Quellen fehlen." icon="i-fa6-solid-circle-question" to="/getting-started/erster-start" variant="outline" />
+        <UPageCard class="docs-rounded-card" title="Wo finde ich meine Rechnung?" description="Der Rechnungsbereich ist als TODO markiert, bis seine Existenz und der Menüpfad im Panel bestätigt sind." icon="i-fa6-solid-file-lines" to="/abrechnung/rechnungen" variant="outline" />
+        <UPageCard class="docs-rounded-card" title="Welche Befehle hat der Discord-Bot?" description="Die vollständige Befehlsliste muss aus den Panel-Quellen ermittelt werden." icon="i-fa6-solid-circle-question" to="/discord-bot/befehle" variant="outline" />
+        <UPageCard class="docs-rounded-card" title="Wie erreiche ich den Support?" description="Der offizielle Kontaktweg muss anhand der Kundenseite bestätigt werden." icon="i-fa6-solid-life-ring" to="/support/kontakt" variant="outline" />
       </UPageGrid>
     </UPageSection>
 
