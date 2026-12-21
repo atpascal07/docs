@@ -26,6 +26,9 @@ Ein Server bietet eine Umgebung für Anwendungen oder Dienste. Vor dem Betrieb s
 - [Backups planen und wiederherstellen](/products/backups)
 - [HTTPS und SSL/TLS prüfen](/products/ssl)
 - [Eine Website umziehen](/products/website-umzug)
+- [Website-Dateien übertragen](/products/dateien-hochladen)
+- [Datenbank einrichten](/products/datenbank)
+- [Updates sicher durchführen](/products/updates)
 
 ## Nicht sicher, welches Produkt du hast?
 

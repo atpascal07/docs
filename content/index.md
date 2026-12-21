@@ -74,6 +74,34 @@ Richte verschlüsselte Verbindungen ein und prüfe Zertifikate.
 Plane den Wechsel von Dateien, Datenbank, Domain und E-Mail.
 ::
 
+::card{title="Dateien übertragen" icon="i-lucide-folder-up" to="/products/dateien-hochladen"}
+Finde das richtige Zielverzeichnis und übertrage Dateien sicher.
+::
+
+::card{title="Datenbank einrichten" icon="i-lucide-database" to="/products/datenbank"}
+Verbinde deine Anwendung sicher mit einer Datenbank.
+::
+
+::card{title="Updates durchführen" icon="i-lucide-arrow-up-circle" to="/products/updates"}
+Bereite Updates mit Sicherung, Test und Rückfallplan vor.
+::
+
+::card{title="DNS-Einträge verstehen" icon="i-lucide-waypoints" to="/domains/dns-eintraege"}
+Lerne A-, AAAA-, CNAME-, MX- und TXT-Einträge kennen.
+::
+
+::card{title="E-Mail-DNS schützen" icon="i-lucide-mail-check" to="/domains/email-dns"}
+Vermeide Ausfälle bei E-Mail durch sichere DNS-Änderungen.
+::
+
+::card{title="Sicherheits-Checkliste" icon="i-lucide-shield" to="/account/sicherheit"}
+Schütze dein Konto, deine Website und deinen Server.
+::
+
+::card{title="HTTP-Fehlercodes" icon="i-lucide-bug" to="/help/http-statuscodes"}
+Grenze häufige Website- und Serverfehler systematisch ein.
+::
+
 ::
 
 ## Häufige Fragen

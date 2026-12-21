@@ -9,6 +9,8 @@ navigation:
 
 Vertrags- und Zahlungsdetails findest du im Kundenbereich. Welche Optionen verfügbar sind, hängt von deinem Vertrag und der Zahlungsart ab.
 
+[Sicherheits-Checkliste öffnen](/account/sicherheit) · [Zugangsdaten schützen](/account/security)
+
 ## Kontodaten
 
 Halte deine Kontakt- und Rechnungsdaten aktuell, damit wichtige Hinweise dich erreichen. Schütze dein Konto mit einem einzigartigen Passwort und aktiviere zusätzliche Sicherheitsfunktionen, sofern angeboten.

@@ -7,6 +7,8 @@ navigation:
 
 # Hilfe & Support
 
+[HTTP-Fehlercodes verstehen](/help/http-statuscodes) · [Support kontaktieren](/help/support)
+
 ## Website nicht erreichbar
 
 1. Prüfe im Kundenbereich, ob das Produkt aktiv ist.
