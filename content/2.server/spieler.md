@@ -1,22 +1,12 @@
 ---
 title: Spieler
-description: TODO – Panel-Ablauf verifizieren.
+description: Spielerliste und Moderationsaktionen für Minecraft Java.
 navigation:
   title: Spieler
 ---
 
 # Spieler
 
-## Wofür ist das?
+Bei Minecraft-Java-Servern steht unter **Meine Server → [Server] → Spieler** eine Spielerliste zur Verfügung. Mit Power-Berechtigung und laufendem Server kannst du einen Minecraft-Namen zur Whitelist hinzufügen, zum Operator machen, kicken, bannen oder entbannen. Der eingegebene Name muss dem Minecraft-Spielernamen entsprechen.
 
-Diese Seite soll erklären, wie du **Spieler-Verwaltung** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
-
-## Schritt für Schritt
-
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
-
-## Wenn etwas nicht klappt
-
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+Diese Verwaltungsaktionen wirken direkt auf den Spielserver. Prüfe den Namen und die gewünschte Aktion vor dem Absenden.

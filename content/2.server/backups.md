@@ -1,22 +1,12 @@
 ---
 title: Backups
-description: TODO – Panel-Ablauf verifizieren.
+description: Backups deines Gameservers erstellen und verwalten.
 navigation:
   title: Backups
 ---
 
 # Backups
 
-## Wofür ist das?
+Öffne **Meine Server → [Server] → Backups**. Die Oberfläche zeigt vorhandene Sicherungen und das im Paket geltende Limit. Mit **Backup erstellen** startest du eine Sicherung; sie erscheint in der Liste, sobald sie fertig ist. Das Panel bietet für Backups Aktionen wie Herunterladen, Wiederherstellen, Sperren und Löschen, sofern diese für das Backup verfügbar sind.
 
-Diese Seite soll erklären, wie du **Backups** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
-
-## Schritt für Schritt
-
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
-
-## Wenn etwas nicht klappt
-
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+Ein Backup ist kein Ersatz für eine unabhängige eigene Sicherung. Prüfe vor einer Wiederherstellung sorgfältig, dass du den richtigen Sicherungsstand ausgewählt hast. Wenn das Paket kein Backup-Kontingent vorsieht, kann die Erstellen-Schaltfläche deaktiviert sein.

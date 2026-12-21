@@ -1,22 +1,12 @@
 ---
 title: Datenbanken
-description: TODO – Panel-Ablauf verifizieren.
+description: MySQL-Datenbanken für Plugins und Mods verwalten.
 navigation:
   title: Datenbanken
 ---
 
 # Datenbanken
 
-## Wofür ist das?
+Öffne **Meine Server → [Server] → Datenbanken**. Die Zahl der verfügbaren Datenbanken richtet sich nach dem angezeigten Paketlimit. Über **Neue Datenbank** kannst du einen Namen aus Buchstaben, Zahlen und Unterstrichen vergeben. Bei **Erlaubt von** bedeutet `%`, dass Verbindungen von überall zugelassen werden; für eine Einschränkung trägst du stattdessen die gewünschte IP-Adresse ein.
 
-Diese Seite soll erklären, wie du **Datenbanken** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
-
-## Schritt für Schritt
-
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
-
-## Wenn etwas nicht klappt
-
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+Das Panel kann Datenbanken auflisten, erstellen, Zugangsdaten neu setzen und Datenbanken löschen. Behandle Zugangsdaten vertraulich und erlaube entfernte Verbindungen nur, wenn nötig. Änderungen sind nur mit entsprechender Berechtigung möglich.

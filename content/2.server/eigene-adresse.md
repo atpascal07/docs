@@ -1,22 +1,12 @@
 ---
 title: Eigene Adresse
-description: TODO – Panel-Ablauf verifizieren.
+description: Eine leicht merkbare Serveradresse einrichten.
 navigation:
   title: Eigene Adresse
 ---
 
 # Eigene Adresse
 
-## Wofür ist das?
+Wenn die Funktion für deinen Server verfügbar ist, öffne **Meine Server → [Server] → Öffentliche Seite** und trage unter **Einfache Adresse** den gewünschten Namen ein. Das Panel ergänzt die angezeigte Domain. Leeres Feld entfernt die eigene Adresse. Für Minecraft Java funktioniert die Adresse laut Oberfläche ohne Port; bei anderen Spielen müssen Spieler den Port weiterhin angeben.
 
-Diese Seite soll erklären, wie du **Eigene Server-Adresse** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
-
-## Schritt für Schritt
-
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
-
-## Wenn etwas nicht klappt
-
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+Die Möglichkeit hängt von der Konfiguration des Anbieters ab. Wenn der Abschnitt fehlt, ist die Funktion derzeit nicht für diesen Server eingerichtet.

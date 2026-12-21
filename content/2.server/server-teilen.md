@@ -1,22 +1,12 @@
 ---
 title: Server teilen
-description: TODO – Panel-Ablauf verifizieren.
+description: Freunde einladen und ihre Serverrechte festlegen.
 navigation:
   title: Server teilen
 ---
 
 # Server teilen
 
-## Wofür ist das?
+Als Serverbesitzer kannst du unter **Meine Server → [Server] → Zugriff** Personen per E-Mail einladen. Die eingeladene Person erhält einen Link und meldet sich mit dieser E-Mail an oder registriert damit ein Konto. Du legst die erlaubten Aktionen einzeln fest, etwa Power, Backups, Datenbanken, Einstellungen und Game-Panel-Zugang. Teile niemals dein eigenes Passwort.
 
-Diese Seite soll erklären, wie du **Server-Zugriff teilen** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
-
-## Schritt für Schritt
-
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
-
-## Wenn etwas nicht klappt
-
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+Die Panel-Oberfläche nennt ein Maximum von zehn Mitgliedern pro Server. Geteilte Nutzer sehen, dass der Server dir gehört, und können sich selbst aus dem Zugriff entfernen. Als Besitzer kannst du Zugriffe verwalten und entziehen.

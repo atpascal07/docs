@@ -1,22 +1,12 @@
 ---
 title: Einstellungen
-description: TODO – Panel-Ablauf verifizieren.
+description: Spiel, Version und weitere Gameserver-Einstellungen anpassen.
 navigation:
   title: Einstellungen
 ---
 
 # Einstellungen
 
-## Wofür ist das?
+Öffne **Meine Server → [Server] → Einstellungen**. Je nach Spiel und Berechtigung findest du dort Start-/Spielvariablen und – bei Minecraft Java – Einstellungen aus `server.properties`. Änderungen an Spielvariablen und Minecraft-Eigenschaften werden laut Panel erst nach einem Neustart wirksam.
 
-Diese Seite soll erklären, wie du **Server-Einstellungen** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
-
-## Schritt für Schritt
-
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
-
-## Wenn etwas nicht klappt
-
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+Serverbesitzer können außerdem den Servernamen ändern, verfügbare Spielversionen wechseln, den Server neu installieren oder bei Minecraft Java eine neue Welt erstellen. Eine neue Welt ersetzt Overworld, Nether und End; wenn das Paket Backups erlaubt, wird davor eine Sicherung erstellt. Eine Neuinstallation kann eigene Dateien verlieren – sichere wichtige Daten vorher. Die verfügbaren Versionen und Spiele hängen vom Game-Panel ab.

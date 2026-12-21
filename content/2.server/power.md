@@ -1,22 +1,12 @@
 ---
 title: Power
-description: TODO – Panel-Ablauf verifizieren.
+description: Gameserver starten, neu starten oder stoppen.
 navigation:
   title: Power
 ---
 
 # Power
 
-## Wofür ist das?
+Öffne **Meine Server → [Server]**. Bei verfügbarem Live-Zugriff und entsprechender Berechtigung stehen **Start**, **Neustart** und **Stopp** bereit; außerdem gibt es **Erzwungenes Stoppen** (Kill) für Fälle, in denen ein normales Stoppen nicht genügt. Erzwungenes Stoppen kann laufende Prozesse abrupt beenden.
 
-Diese Seite soll erklären, wie du **Power-Aktionen** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
-
-## Schritt für Schritt
-
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
-
-## Wenn etwas nicht klappt
-
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+Der Serverstatus wird in der Übersicht aktualisiert. Pausierte Server haben keine normalen Power-Aktionen; prüfe dann den angezeigten Grund und **Pakete & Rechnungen** oder kontaktiere den Support.

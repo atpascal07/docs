@@ -1,22 +1,12 @@
 ---
 title: Plugins & Mods
-description: TODO – Panel-Ablauf verifizieren.
+description: Plugins und Mods über die Serververwaltung finden und installieren.
 navigation:
   title: Plugins & Mods
 ---
 
 # Plugins & Mods
 
-## Wofür ist das?
+Öffne **Meine Server → [Server] → Plugins** beziehungsweise **Mods**. Wenn die Integration für das jeweilige Spiel verfügbar ist, kannst du nach Erweiterungen suchen und sie mit einem Klick installieren. Das Panel legt die Datei laut Oberfläche im passenden Ordner ab. Danach musst du den Server neu starten.
 
-Diese Seite soll erklären, wie du **Plugins und Mods** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
-
-## Schritt für Schritt
-
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
-
-## Wenn etwas nicht klappt
-
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+Die Suchquellen und Ergebnisse hängen von Spiel und Serverprofil ab. Installiere nur Erweiterungen, denen du vertraust, und prüfe die Kompatibilität mit der installierten Spielversion. Unter **Installiert** siehst du die erkannten Erweiterungen.

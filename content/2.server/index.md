@@ -1,41 +1,20 @@
 ---
 title: Server
-description: Die Verwaltungsfunktionen deines Gameservers.
+description: Übersicht über Status, Ressourcen und Verwaltung deines Gameservers.
 navigation:
   title: Server
 ---
 
 # Server
 
-Die Verwaltungsfunktionen deines Gameservers.
+Öffne im Kundenbereich **Meine Server** und wähle den Server. Die Übersicht zeigt – abhängig von Serverstatus, Paket und deinen Berechtigungen – Spiel, Standort, Paket, Status und Ressourcen. Bei laufenden Servern kann die Seite Live-Status, Verbindungsadresse, CPU-, RAM-, Speicher- und Netzwerkverbrauch sowie einen Verlauf anzeigen.
 
-> **TODO – Panel-Abgleich erforderlich:** Das Panel-Repository mit `panel/README.md`, `routes/web.php` und `resources/views/` ist in diesem Arbeitsverzeichnis nicht vorhanden. Daher sind konkrete Menüpfade und Abläufe noch nicht verifiziert.
+## Verwaltung
 
-## Themen
-
-- [Konsole](/server/konsole)
-- [Power](/server/power)
-- [Backups](/server/backups)
-- [Datenbanken](/server/datenbanken)
-- [Einstellungen](/server/einstellungen)
-- [SFTP](/server/sftp)
-- [Spieler](/server/spieler)
-- [Zeitpläne](/server/zeitplaene)
+- [Konsole](/server/konsole) und [Power-Steuerung](/server/power)
+- [Backups](/server/backups) und [Datenbanken](/server/datenbanken)
+- [Einstellungen](/server/einstellungen), [SFTP](/server/sftp), [Spieler](/server/spieler), [Zeitpläne](/server/zeitplaene)
 - [Plugins & Mods](/server/plugins-mods)
-- [Eigene Adresse](/server/eigene-adresse)
-- [Server teilen](/server/server-teilen)
+- [Eigene Adresse](/server/eigene-adresse) und [Server teilen](/server/server-teilen)
 
-## Wofür ist das?
-
-Diese Übersicht führt dich zu den passenden Anleitungen im Bereich **Server**. Welche Optionen dir angezeigt werden, hängt von den im Panel bestätigten Funktionen und deinem Konto ab.
-
-## Schritt für Schritt
-
-- Öffne das Thema, das zu deiner Frage passt.
-- Folge ausschließlich den im Panel angezeigten Schritten.
-- **TODO:** Die tatsächlichen Menünamen und Schritte nach Prüfung der Panel-Views eintragen.
-
-## Wenn etwas nicht klappt
-
-Notiere den genauen Bildschirm, die angezeigte Meldung und den Zeitpunkt. **TODO:** Verifizierte Ursachen und den Supportweg aus dem Panel ergänzen. Sende keine Passwörter, Tokens oder Schlüssel.
-
+Welche Aktionen sichtbar sind, hängt von den vom Besitzer vergebenen Rechten, dem Paket und davon ab, ob der Server bereit, aktiv oder pausiert ist. Bei Problemen kannst du direkt über die Serverübersicht ein Support-Ticket für diesen Server öffnen.

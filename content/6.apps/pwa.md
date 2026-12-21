@@ -1,22 +1,22 @@
 ---
 title: Web-App (PWA)
-description: TODO – Panel-Ablauf verifizieren.
+description: Your Hoster im Browser nutzen und als Web-App installieren.
 navigation:
   title: Web-App (PWA)
 ---
 
 # Web-App (PWA)
 
-## Wofür ist das?
+Das Panel-README beschreibt das Kundenpanel als installierbare Web-App (PWA). Damit kannst du es – abhängig von Browser und Betriebssystem – zum Startbildschirm oder als App-Verknüpfung hinzufügen.
 
-Diese Seite soll erklären, wie du **PWA** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
+## Installation
 
-## Schritt für Schritt
+1. Öffne das Your-Hoster-Panel in einem aktuellen Browser und melde dich an.
+2. Nutze die Browserfunktion **Installieren** oder **Zum Startbildschirm hinzufügen**, falls sie angeboten wird. Die Bezeichnung hängt vom Browser und Gerät ab.
+3. Starte die Verknüpfung wie eine App. Sie verwendet weiterhin dein Panel-Konto.
 
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
+Push-Mitteilungen können für Webbrowser aktiviert werden. Öffne **Benachrichtigungen → Push auf diesem Gerät → Einschalten** und erlaube Mitteilungen im Browser. Laut Panel-Dokumentation wird Safari auf dem iPhone ab iOS 16.4 nur unterstützt, wenn die Web-App zum Home-Bildschirm hinzugefügt wurde. Web Push benötigt VAPID-Schlüssel, die das Panel beim ersten Einsatz selbst erzeugt; der Versand benötigt eine laufende Warteschlange.
 
-## Wenn etwas nicht klappt
+## Wenn die Installation oder Push nicht angeboten wird
 
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+Browserunterstützung und Menünamen unterscheiden sich. Prüfe, ob Mitteilungen in den Browser-Einstellungen für die Website erlaubt sind, und lade die Seite neu. Wenn es weiter nicht klappt, verwende das Web-Panel direkt oder kontaktiere den Support.

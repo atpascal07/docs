@@ -1,22 +1,12 @@
 ---
 title: Zeitpläne
-description: TODO – Panel-Ablauf verifizieren.
+description: Wiederkehrende Serveraktionen planen.
 navigation:
   title: Zeitpläne
 ---
 
 # Zeitpläne
 
-## Wofür ist das?
+Öffne **Meine Server → [Server] → Zeitpläne**. Mit den nötigen Einstellungsrechten kannst du eine Aktion für eine Uhrzeit und einen Wochentag planen: Neustart, Backup, Start, Stopp oder einen Spielbefehl. Optional lässt sich eine Warnung im Spielchat eine Minute vorher aktivieren.
 
-Diese Seite soll erklären, wie du **Zeitpläne** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
-
-## Schritt für Schritt
-
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
-
-## Wenn etwas nicht klappt
-
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+Bei der Aktion **Befehl** gib den vom Spiel erwarteten Befehl ein. Prüfe Zeit und Wochentag vor dem Speichern; die verfügbaren Optionen werden vom Panel angezeigt.

@@ -1,22 +1,24 @@
 ---
 title: Android
-description: TODO – Panel-Ablauf verifizieren.
+description: Android-App und Anmeldung mit deinem Your Hoster-Konto.
 navigation:
   title: Android
 ---
 
 # Android
 
-## Wofür ist das?
+## Verfügbarkeit
 
-Diese Seite soll erklären, wie du **Android-App** im Kundenbereich von Your Hoster nutzt. Ob und wie diese Funktion im Panel verfügbar ist, muss anhand der Panel-Quellen bestätigt werden.
+Das Panel enthält eine offizielle Android-App-Anbindung unter `/api/v1/app`. Die mitgelieferte APK ist eine Flutter-App. Das Panel-README bestätigt Anmeldung mit E-Mail, Passwort und gegebenenfalls 2FA; dabei erhält die App einen eigenen API-Zugang. Dieser Zugang wird im Konto angezeigt und kann dort widerrufen werden. Die konkrete APK-Version und der offizielle Download-Link sind in den geprüften Dateien nicht zuverlässig dokumentiert – verwende daher nur den Download-Link, den Your Hoster selbst bereitstellt.
 
-## Schritt für Schritt
+## Anmeldung und Zugriff
 
-- **TODO:** Vorhandensein und Menüpfad in `panel/routes/web.php` und den zugehörigen Views prüfen.
-- **TODO:** Verifizierte Schritte, sichtbare Optionen und sichere Hinweise ergänzen.
-- **TODO:** Falls die Funktion nicht existiert, diese Anleitung aus der Navigation entfernen.
+1. Installiere die APK ausschließlich aus einer offiziellen Your-Hoster-Quelle.
+2. Melde dich mit der E-Mail-Adresse und dem Passwort deines Panel-Kontos an. Falls 2FA aktiviert ist, gib auch den angeforderten Code ein.
+3. Die App verwendet einen eigenen Zugang. Du kannst ihn im Panel unter **Konto → API** kontrollieren und widerrufen. Nach dem Widerruf funktioniert diese App-Anmeldung nicht mehr, bis sie erneut eingerichtet wird.
 
-## Wenn etwas nicht klappt
+Die App-Anbindung unterstützt Push-Mitteilungen, sofern sie für das Konto/Gerät aktiviert und serverseitig eingerichtet sind. Die Dokumentation des Panels nennt Firebase als Voraussetzung für Android-Push. Ob Push auf deinem Gerät aktiv ist, prüfe in **Benachrichtigungen → Push auf diesem Gerät**.
 
-**TODO:** Verifizierte Fehlermeldungen, mögliche Ursachen und den offiziellen Supportweg aus dem Panel ergänzen. Bis dahin keine Zugangsdaten, Tokens oder Server-Schlüssel weitergeben.
+## Sicherheit
+
+Teile weder Passwort noch 2FA-Code oder App-Zugang. Installationsdateien aus nicht verifizierten Quellen können verändert sein. Bei Anmeldeproblemen prüfe zunächst, ob dein Konto im Web-Panel funktioniert und ob der App-Zugang nicht widerrufen wurde; bei weiterem Fehler wende dich an den Support.
