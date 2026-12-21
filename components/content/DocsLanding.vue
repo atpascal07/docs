@@ -11,7 +11,7 @@
       </template>
       <template #headline>
         <UBadge color="primary" variant="subtle" icon="i-fa6-solid-wand-magic-sparkles" to="/changelog">
-          Neuigkeiten im Changelog · TODO: aktuelle Version ergänzen
+          Neuigkeiten und Änderungen
         </UBadge>
       </template>
       <template #links>
@@ -37,13 +37,13 @@
     >
       <UPageGrid>
         <UPageCard class="docs-rounded-card" title="Server verwalten" description="Konsole, Power, Dateien, Spieler und Einstellungen." icon="i-fa6-solid-server" to="/server" spotlight spotlight-color="primary" :ui="{ leadingIcon: 'text-rose-500' }" />
-        <UPageCard class="docs-rounded-card" title="Backups & Datenbanken" description="Sicherungen und Datenbanken – Verfügbarkeit im Panel zu prüfen." icon="i-fa6-solid-database" to="/server/backups" spotlight spotlight-color="warning" :ui="{ leadingIcon: 'text-cyan-500' }" />
+        <UPageCard class="docs-rounded-card" title="Backups & Datenbanken" description="Sicherungen erstellen und MySQL-Datenbanken verwalten." icon="i-fa6-solid-database" to="/server/backups" spotlight spotlight-color="warning" :ui="{ leadingIcon: 'text-cyan-500' }" />
         <UPageCard class="docs-rounded-card" title="Abrechnung" description="Abos, Rechnungen, Guthaben, Gutscheine und Paketwechsel." icon="i-fa6-solid-receipt" to="/abrechnung" spotlight spotlight-color="success" :ui="{ leadingIcon: 'text-fuchsia-500' }" />
         <UPageCard class="docs-rounded-card" title="Konto & Sicherheit" description="Passkeys, 2FA, Discord und Benachrichtigungen." icon="i-fa6-solid-shield-halved" to="/konto-sicherheit" spotlight spotlight-color="error" :ui="{ leadingIcon: 'text-orange-500' }" />
         <UPageCard class="docs-rounded-card" title="Community" description="Öffentliche Serverseite, Serverliste und Ideen." icon="i-fa6-solid-users" to="/community" spotlight spotlight-color="secondary" :ui="{ leadingIcon: 'text-indigo-500' }" />
         <UPageCard class="docs-rounded-card" title="Apps" description="PWA, Android und iPhone." icon="i-fa6-solid-mobile-screen-button" to="/apps" spotlight spotlight-color="info" :ui="{ leadingIcon: 'text-teal-500' }" />
-        <UPageCard class="docs-rounded-card" title="Discord-Bot" description="Befehle und Funktionen – TODO: Befehle aus dem Panel prüfen." icon="i-fa6-solid-robot" to="/discord-bot" spotlight spotlight-color="warning" :ui="{ leadingIcon: 'text-pink-500' }" />
-        <UPageCard class="docs-rounded-card" title="Kunden-API" description="API-Referenz und curl-Beispiele – TODO: Endpunkte verifizieren." icon="i-fa6-solid-code" to="/api" spotlight spotlight-color="primary" :ui="{ leadingIcon: 'text-lime-500' }" />
+        <UPageCard class="docs-rounded-card" title="Discord-Bot" description="Serverstatus, Serveraktionen und Kundeninformationen per Discord-Bot." icon="i-fa6-solid-robot" to="/discord-bot" spotlight spotlight-color="warning" :ui="{ leadingIcon: 'text-pink-500' }" />
+        <UPageCard class="docs-rounded-card" title="Kunden-API" description="Tokens, Rechte und API-Aufrufe für eigene Integrationen." icon="i-fa6-solid-code" to="/api" spotlight spotlight-color="primary" :ui="{ leadingIcon: 'text-lime-500' }" />
         <UPageCard class="docs-rounded-card" title="Support & FAQ" description="Hilfe finden und häufige Fragen klären." icon="i-fa6-solid-life-ring" to="/support" spotlight spotlight-color="success" :ui="{ leadingIcon: 'text-sky-500' }" />
       </UPageGrid>
     </UPageSection>
@@ -54,16 +54,16 @@
       orientation="horizontal"
     >
       <UPageGrid class="md:grid-cols-2">
-        <UPageCard class="docs-rounded-card" title="Wie starte ich meinen Gameserver?" description="Öffne die Serververwaltung und folge der Start-Anleitung. Der exakte Panel-Ablauf ist noch TODO – Panel-Quellen fehlen." icon="i-fa6-solid-circle-question" to="/getting-started/erster-start" variant="outline" />
-        <UPageCard class="docs-rounded-card" title="Wo finde ich meine Rechnung?" description="Der Rechnungsbereich ist als TODO markiert, bis seine Existenz und der Menüpfad im Panel bestätigt sind." icon="i-fa6-solid-file-lines" to="/abrechnung/rechnungen" variant="outline" />
-        <UPageCard class="docs-rounded-card" title="Welche Befehle hat der Discord-Bot?" description="Die vollständige Befehlsliste muss aus den Panel-Quellen ermittelt werden." icon="i-fa6-solid-circle-question" to="/discord-bot/befehle" variant="outline" />
-        <UPageCard class="docs-rounded-card" title="Wie erreiche ich den Support?" description="Der offizielle Kontaktweg muss anhand der Kundenseite bestätigt werden." icon="i-fa6-solid-life-ring" to="/support/kontakt" variant="outline" />
+        <UPageCard class="docs-rounded-card" title="Wie starte ich meinen Gameserver?" description="Öffne Meine Server, wähle deinen Server und nutze Start, wenn die Aktion verfügbar ist." icon="i-fa6-solid-circle-question" to="/getting-started/erster-start" variant="outline" />
+        <UPageCard class="docs-rounded-card" title="Wo finde ich meine Rechnung?" description="Deine Rechnungen findest du im Kundenbereich unter Pakete & Rechnungen." icon="i-fa6-solid-file-lines" to="/abrechnung/rechnungen" variant="outline" />
+        <UPageCard class="docs-rounded-card" title="Welche Befehle hat der Discord-Bot?" description="Der Bot bietet Befehle für Server, Status, Abos, Rechnungen, Tickets und Hilfe." icon="i-fa6-solid-circle-question" to="/discord-bot/befehle" variant="outline" />
+        <UPageCard class="docs-rounded-card" title="Wie erreiche ich den Support?" description="Öffne im Kundenbereich ein Support-Ticket, wenn du Hilfe brauchst." icon="i-fa6-solid-life-ring" to="/support/kontakt" variant="outline" />
       </UPageGrid>
     </UPageSection>
 
     <UPageSection
       title="Noch Fragen? Wir helfen dir."
-      description="Sieh dir die Support-Übersicht an. Den tatsächlichen Kontaktweg ergänzen wir nach Prüfung der Panel-Views."
+      description="Eröffne ein Support-Ticket oder durchsuche die häufigen Fragen."
       orientation="horizontal"
       :links="[
         { label: 'Zum Support', to: '/support/kontakt', icon: 'i-fa6-solid-arrow-up-right-from-square' },

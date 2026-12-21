@@ -2,6 +2,8 @@ export default defineAppConfig({
   docus: {
     locale: 'de',
   },
+  // Hide Docus-generated GitHub navigation and per-page edit/report links.
+  github: null,
   ui: {
     colors: {
       primary: 'blue',

@@ -52,12 +52,29 @@ select {
   --ui-primary: #7894ff;
 }
 
-/* Enforce the card shape independently of Tailwind's runtime class scanning. */
+/* A visibly soft, consistent card shape across Nuxt UI/Docus card internals. */
+.docs-rounded-card,
+.docs-rounded-card [data-slot='base'],
+.docs-rounded-card [data-slot='root'],
+.docs-rounded-card [data-slot='spotlight'] {
+  border-radius: 1.5rem !important;
+}
+
 .docs-rounded-card {
+  overflow: hidden;
+  clip-path: inset(0 round 1.5rem);
+}
+
+/* Rounded borders also apply to cards rendered by Docus content components. */
+[data-slot='card'],
+[data-slot='page-card'] {
   border-radius: 1.5rem !important;
   overflow: hidden;
 }
 
-.docs-rounded-card > [data-slot='spotlight'] {
-  border-radius: inherit;
+/* Docus injects repository links from deployment metadata; keep the docs UI clean. */
+a[aria-label='GitHub'],
+a[aria-label='GitHub repository'],
+main [role='separator'][data-orientation='horizontal'][data-slot='root']:has(a[href*='github.com/'][href*='/edit/']) {
+  display: none !important;
 }
