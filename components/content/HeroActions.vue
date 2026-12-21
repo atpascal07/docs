@@ -1,9 +1,9 @@
 <template>
   <div class="flex flex-wrap justify-center gap-3">
-    <UButton to="/getting-started" size="xl" icon="i-lucide-arrow-right">
+    <UButton to="/getting-started" size="xl" icon="i-fa6-solid-arrow-right">
       Jetzt loslegen
     </UButton>
-    <UButton to="/server" size="xl" variant="outline" icon="i-lucide-book-open">
+    <UButton to="/server" size="xl" variant="outline" icon="i-fa6-solid-book-open">
       Alle Themen ansehen
     </UButton>
   </div>

@@ -5,6 +5,7 @@
     "build": "nuxt build"
   },
   "dependencies": {
+    "@iconify-json/fa6-solid": "1.2.4",
     "@nuxt/devtools": "^4.3.0",
     "@nuxt/kit": "^4.7.1",
     "better-sqlite3": "^13.2.0",
