@@ -21,8 +21,7 @@ navigation:
     <UBadge color="primary" variant="subtle" icon="i-lucide-sparkles" to="/changelog">Neuigkeiten im Changelog <span class="ml-1">TODO: aktuelle Version ergänzen</span></UBadge>
   </template>
   <template #links>
-    <UButton to="/getting-started" size="xl" icon="i-lucide-arrow-right">Jetzt loslegen</UButton>
-    <UButton to="/server" size="xl" variant="outline" icon="i-lucide-book-open">Alle Themen ansehen</UButton>
+    <HeroActions />
   </template>
 </UPageHero>
 

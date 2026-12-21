@@ -4,6 +4,7 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
   site: {
     name: 'Your Hoster Docs',
+    url: 'https://docs.yourhoster.at',
   },
   devServer: {
     host: '0.0.0.0',
