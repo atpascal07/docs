@@ -1,0 +1,28 @@
+@import '@fontsource/archivo/400.css';
+@import '@fontsource/archivo/500.css';
+@import '@fontsource/archivo/600.css';
+@import '@fontsource/archivo/700.css';
+
+:root {
+  --ui-color-primary-500: #2453ff;
+  --ui-color-primary-600: #1d45e5;
+  --ui-color-primary-700: #193ac2;
+  --ui-primary: #2453ff;
+  font-family: 'Archivo', sans-serif;
+}
+
+html,
+body,
+button,
+input,
+textarea,
+select {
+  font-family: 'Archivo', sans-serif;
+}
+
+.dark {
+  --ui-color-primary-400: #7894ff;
+  --ui-color-primary-500: #7894ff;
+  --ui-color-primary-600: #5e7cff;
+  --ui-primary: #7894ff;
+}
